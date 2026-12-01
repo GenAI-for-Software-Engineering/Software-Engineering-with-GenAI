@@ -25,8 +25,11 @@ This repository contains:
 | 9 | From Requirements to a Defensible System Design | [📄 Assignment](Assignments/Lab9) | — | — |
 | 10 | Static Code Analysis with SonarQube | [📄 Assignment](Assignments/Lab10) | — | [📚 Material](Material/Lab10) |
 | 11 | Automated Unit Testing and Coverage Analysis | [📄 Assignment](Assignments/Lab11) | — | [📚 Material](Material/Lab11) |
+| 12 | Unit Tests Written by an LLM, Made Stronger with Mutation Testing | [📄 Assignment](Assignments/Lab12) | — | [📚 Material](Material/Lab12) |
 
-> Lab 1–3 assignments come in group variants (G1–G2, G3–G4, G5–G6) — see each lab's folder. Lab 4 is a single assignment (a direct extension of Lab 3). Labs 7, 9 and 10 have multiple PDFs assigned group-wise. Lab 8 has three scenario variants (Cab Ride Booking, Home Appliance Repair, Online Food Ordering), and Lab 11 has three system variants (Ride Management, Library Management, E-Commerce Order Fulfillment), each with its own code in `Material/Lab11`.
+> Lab 1–3 assignments come in group variants (G1–G2, G3–G4, G5–G6) — see each lab's folder. Lab 4 is a single assignment (a direct extension of Lab 3). Labs 7, 9 and 10 have multiple PDFs assigned group-wise. Lab 8 has three scenario variants (Cab Ride Booking, Home Appliance Repair, Online Food Ordering), Lab 11 has three system variants (Ride Management, Library Management, E-Commerce Order Fulfillment), and Lab 12 has three program variants (Triangle Classifier, Calendar Date Validator, Cinema Ticket Price Calculator). Labs 11 and 12 each have their own code in the matching `Material/` folder.
+>
+> ✅ All labs for the course are now published.
 
 ---
 
@@ -74,10 +77,14 @@ This repository contains:
 │   │   ├── Lab10_Day1_Instructions.pdf
 │   │   ├── Lab10_Day2_Instructions.pdf
 │   │   └── Lab10_Day3_Instructions.pdf
-│   └── Lab11/
-│       ├── Lab11_Assignment_1.pdf
-│       ├── Lab11_Assignment_2.pdf
-│       └── Lab11_Assignment_3.pdf
+│   ├── Lab11/
+│   │   ├── Lab11_Assignment_1.pdf
+│   │   ├── Lab11_Assignment_2.pdf
+│   │   └── Lab11_Assignment_3.pdf
+│   └── Lab12/
+│       ├── IT314_Lab12_DayA_Instructions.pdf
+│       ├── IT314_Lab12_DayB_Instructions.pdf
+│       └── IT314_Lab12_DayC_Instructions.pdf
 │
 └── Material/
     ├── Lab1/
@@ -94,10 +101,14 @@ This repository contains:
     │   ├── Lab10_Day1_Code.zip
     │   ├── Lab10_Day2_Code.zip
     │   └── Lab10_Day3_Code.zip
-    └── Lab11/
-        ├── ride_management_1.zip
-        ├── library-management_2.zip
-        └── Lab_11_ecommerce_fulfillment_3.zip
+    ├── Lab11/
+    │   ├── ride_management_1.zip
+    │   ├── library-management_2.zip
+    │   └── Lab_11_ecommerce_fulfillment_3.zip
+    └── Lab12/
+        ├── Lab12_DayA.zip
+        ├── Lab12_DayB.zip
+        └── Lab12_DayC.zip
 ```
 
 ---
@@ -105,6 +116,6 @@ This repository contains:
 ## Notes
 
 * Explanation and solution videos are provided for reference purposes.
-* Each lab's `Material/` folder (Lab 1, Lab 2, Lab 5, Lab 10, and Lab 11) contains slides, guides, and starter code for that lab.
+* Each lab's `Material/` folder (Lab 1, Lab 2, Lab 5, Lab 10, Lab 11, and Lab 12) contains slides, guides, and starter code for that lab.
 * Assignment PDFs vary slightly by group (G1–G2, G3–G4, G5–G6) but follow the same lab objective.
 * Sample code and starter files are intended for learning purposes and should not be copied directly into submissions.
